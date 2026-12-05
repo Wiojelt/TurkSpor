@@ -38,23 +38,21 @@
     },
     "papazsports": {
       "gateways": [
-        "https://bit.ly/m/papazsports",
-        "http://sy-re.com/papaz-web"
+        "http://sy-re.com/papaz-web",
+        "https://bit.ly/m/papazsports"
       ],
       "candidates": [
-        "https://www.papazsports1031.pro/",
-        "https://www.papazsports1032.pro/"
+        "https://www.papazsports1037.pro/"
       ]
     },
     "ardaspor": {
       "gateways": [
+        "https://ardaspor.live/",
         "https://www.ardasporgiris.site/"
       ],
       "candidates": [
-        "https://ardaspor.live/",
-        "https://ardaspor37.top/",
-        "https://ardaspor34.top/",
-        "https://ardaspor33.top/"
+        "https://ardaspor43.top/",
+        "https://ardaspor.live/"
       ]
     },
     "mahsunsports": {
@@ -62,8 +60,7 @@
         "https://mahsunsports.com/"
       ],
       "candidates": [
-        "https://mahsunsports.xyz/",
-        "https://mahsunsports55.xyz/",
+        "https://mahsunsports64.xyz/",
         "https://mahsunsports.com/"
       ]
     },
@@ -101,8 +98,8 @@
         "https://taraftarium24.ch/"
       ],
       "candidates": [
-        "https://taraftarium24.io/",
-        "https://inattv1325.xyz/"
+        "https://taraftarium1093.xyz/",
+        "https://taraftarium24.io/"
       ]
     },
     "selcuksports": {
@@ -112,9 +109,7 @@
       "candidates": [
         "https://www.selcuksportshda991deb66e.xyz/",
         "https://www.selcuksportshd34d51bc052.xyz/",
-        "https://www.selcuksportshd14e17ba2ad.xyz/",
-        "https://www.selcuksportshdfe44b96fcb.xyz/",
-        "https://www.selcuksportshdbd813bd00f.xyz/"
+        "https://www.selcuksportshdfe44b96fcb.xyz/"
       ]
     },
     "mackeyfi": {
@@ -127,8 +122,8 @@
     },
     "zbahistv": {
       "candidates": [
-        "https://101baywintv.live/",
-        "https://100baywintv.live/"
+        "https://zbahistv67.com/",
+        "https://101baywintv.live/"
       ]
     },
     "intersportv": {
@@ -482,12 +477,23 @@
     },
     "atomspor": {
       "gateways": [
-        "https://atomsportv519.top/"
+        "https://www.atomsportv522.top/"
       ],
       "candidates": [
-        "https://www.atomsportv520.top/",
-        "https://atomsportv519.top/",
-        "https://atomsportv520.top/"
+        "https://www.atomsportv522.top/"
+      ]
+    },
+    "jestyayin": {
+      "gateways": [
+        "https://t2m.co/jestyayin"
+      ],
+      "candidates": [
+        "https://www.jestyayin983.com/"
+      ]
+    },
+    "trgoals": {
+      "candidates": [
+        "https://www.trgoals184.top/"
       ]
     }
   }
