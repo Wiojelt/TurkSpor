@@ -1,13 +1,13 @@
 {
-  "name": "TurkSpor",
-  "description": "Canlı spor kaynakları ve domain yenileme",
-  "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png",
-  "manifestVersion": 1,
-  "pluginLists": [
-    "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/plugins.json?t=1795292130"
-  ],
-  "lastUpdated": 1795034254,
-  "pluginCount": 45,
-  "timestamp": 1795356162,
-  "version": 2
+    "name": "TurkSpor",
+    "description": "Canlı spor kaynakları ve domain yenileme",
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png",
+    "manifestVersion": 1,
+    "pluginLists": [
+        "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/plugins.json?t=1796502536"
+    ],
+    "lastUpdated": 1795034254,
+    "pluginCount": 45,
+    "timestamp": 1795356162,
+    "version": 2
 }
