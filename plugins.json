@@ -776,16 +776,16 @@
     "hash": "43f41ab9a88297253bb2c0265f7c760b3f0379265d4e1d2a955a3fd8bfcead40"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VionTV.cs3?v=82b850013657",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VionTV.cs3?v=0ecdb893ac01",
     "status": 3,
-    "version": 9,
+    "version": 10,
     "name": "VionTV",
     "internalName": "VionTV",
     "authors": [
       "Wiojelt"
     ],
     "description": "Mien TV canlı TV kanallarını kategori, arama ve kanal logolarıyla sunar.",
-    "fileSize": 161883,
+    "fileSize": 161916,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -793,8 +793,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/MienTV.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-82b850013657eef8a59c2b65951396fdf3cb7e64a1e3eea110d03dbbdd2fcfb9",
-    "hash": "82b850013657eef8a59c2b65951396fdf3cb7e64a1e3eea110d03dbbdd2fcfb9"
+    "fileHash": "sha256-0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034",
+    "hash": "0ecdb893ac016c5083bba8be4487afac722132f6b7d3c5d9fde4e65cd57bf034"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/VivoXSpor.cs3?v=f8dd765ea7df",
@@ -880,16 +880,16 @@
     "hash": "6dd0bb027803fa91105e06fe02e4a09571c5d91d511f84a6d51bd9f2b23a1989"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=eff43c10e5a4",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=906bec09c4e3",
     "status": 3,
-    "version": 62,
+    "version": 63,
     "name": "WioSpor",
     "internalName": "WioSpor",
     "authors": [
       "Wiojelt"
     ],
     "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
-    "fileSize": 846391,
+    "fileSize": 846400,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -897,8 +897,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
     "apiVersion": 1,
-    "fileHash": "sha256-eff43c10e5a41748cfc3957051b414b8d96a4742a34d0e2fa96a77f6a5d31c6a",
-    "hash": "eff43c10e5a41748cfc3957051b414b8d96a4742a34d0e2fa96a77f6a5d31c6a"
+    "fileHash": "sha256-906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a",
+    "hash": "906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSync.cs3?v=05839cdc2a86",
