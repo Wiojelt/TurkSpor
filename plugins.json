@@ -880,16 +880,16 @@
     "hash": "6dd0bb027803fa91105e06fe02e4a09571c5d91d511f84a6d51bd9f2b23a1989"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=906bec09c4e3",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=e4302eff29c9",
     "status": 3,
-    "version": 63,
+    "version": 64,
     "name": "WioSpor",
     "internalName": "WioSpor",
     "authors": [
       "Wiojelt"
     ],
     "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
-    "fileSize": 846400,
+    "fileSize": 846426,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -897,8 +897,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
     "apiVersion": 1,
-    "fileHash": "sha256-906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a",
-    "hash": "906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a"
+    "fileHash": "sha256-e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c",
+    "hash": "e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSync.cs3?v=05839cdc2a86",
