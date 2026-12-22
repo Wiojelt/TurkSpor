@@ -42,17 +42,17 @@
     "hash": "c7ad4d0ca6544c5897ef13dbe5740af167c465d00b38eb09ec7d667aef8ed739"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=f1cffe575866",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=b706525ccde0",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "2 WioCanliTV",
     "internalName": "WioCanliTV",
     "pluginClassName": "dev.wiojelt.wiocanlitv.WioCanliTVPlugin",
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioCanliTV · DoH destekli, çoklu ayna ve ayarlanabilir ülke kategorileriyle canlı TV ve spor kanalları.",
-    "fileSize": 173640,
+    "description": "Wiojelt tarafından ❤️💛",
+    "fileSize": 173102,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -60,8 +60,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/WioCanliTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-f1cffe5758661addea22d5255aecfd2991b2e77cbe901497ccb4012c0f12282d",
-    "hash": "f1cffe5758661addea22d5255aecfd2991b2e77cbe901497ccb4012c0f12282d"
+    "fileHash": "sha256-b706525ccde0764cfd2764dab3116468307498f2f88e5b959d060a16b8075984",
+    "hash": "b706525ccde0764cfd2764dab3116468307498f2f88e5b959d060a16b8075984"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/AtomSpor.cs3?v=bd733112e552",
@@ -902,16 +902,16 @@
     "hash": "6dd0bb027803fa91105e06fe02e4a09571c5d91d511f84a6d51bd9f2b23a1989"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=84b3996b0da6",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=14f120393368",
     "status": 3,
-    "version": 65,
+    "version": 66,
     "name": "WioSpor",
     "internalName": "WioSpor",
     "authors": [
       "Wiojelt"
     ],
     "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
-    "fileSize": 870122,
+    "fileSize": 870066,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -919,8 +919,8 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
     "apiVersion": 1,
-    "fileHash": "sha256-84b3996b0da6d54aef226e060e9752c42fb8f43e1ef80216185d5290e1ae0b6f",
-    "hash": "84b3996b0da6d54aef226e060e9752c42fb8f43e1ef80216185d5290e1ae0b6f"
+    "fileHash": "sha256-14f120393368bf748946057e364f51f914ff3acfa77cf10b3c09a286f9d94144",
+    "hash": "14f120393368bf748946057e364f51f914ff3acfa77cf10b3c09a286f9d94144"
   },
   {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSync.cs3?v=05839cdc2a86",
