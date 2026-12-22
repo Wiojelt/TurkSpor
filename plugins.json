@@ -964,17 +964,17 @@
     "hash": "cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162"
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=ebeeb6ee5747",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=eaf1c28c227a",
     "status": 3,
-    "version": 1,
+    "version": 2,
     "name": "WioCanliTV",
     "internalName": "WioCanliTV",
     "pluginClassName": "dev.wiojelt.wiocanlitv.WioCanliTVPlugin",
     "authors": [
       "Wiojelt"
     ],
-    "description": "WioCanliTV · DoH destekli, çoklu ayna (huhu.bz / huhu.to / oha.to / kool.to / vavoo.to) canlı TV ve spor kanalları.",
-    "fileSize": 169289,
+    "description": "WioCanliTV · DoH destekli, çoklu ayna ve ayarlanabilir ülke kategorileriyle canlı TV ve spor kanalları.",
+    "fileSize": 173039,
     "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
@@ -982,7 +982,7 @@
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/WioCanliTV.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ebeeb6ee574765d4163677bcc9c41b20bb94a2fddb5769c946b73e6b45b2a8dd",
-    "hash": "ebeeb6ee574765d4163677bcc9c41b20bb94a2fddb5769c946b73e6b45b2a8dd"
+    "fileHash": "sha256-eaf1c28c227a8d5f620172c75553d44bd08491660aa1b4ebc838d94f2e047344",
+    "hash": "eaf1c28c227a8d5f620172c75553d44bd08491660aa1b4ebc838d94f2e047344"
   }
 ]
