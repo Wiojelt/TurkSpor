@@ -42,6 +42,28 @@
     "hash": "c7ad4d0ca6544c5897ef13dbe5740af167c465d00b38eb09ec7d667aef8ed739"
   },
   {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=f1cffe575866",
+    "status": 3,
+    "version": 3,
+    "name": "2 WioCanliTV",
+    "internalName": "WioCanliTV",
+    "pluginClassName": "dev.wiojelt.wiocanlitv.WioCanliTVPlugin",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "WioCanliTV · DoH destekli, çoklu ayna ve ayarlanabilir ülke kategorileriyle canlı TV ve spor kanalları.",
+    "fileSize": 173640,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/WioCanliTV.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-f1cffe5758661addea22d5255aecfd2991b2e77cbe901497ccb4012c0f12282d",
+    "hash": "f1cffe5758661addea22d5255aecfd2991b2e77cbe901497ccb4012c0f12282d"
+  },
+  {
     "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/AtomSpor.cs3?v=bd733112e552",
     "status": 3,
     "version": 2,
@@ -962,27 +984,5 @@
     "apiVersion": 1,
     "fileHash": "sha256-cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162",
     "hash": "cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162"
-  },
-  {
-    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioCanliTV.cs3?v=eaf1c28c227a",
-    "status": 3,
-    "version": 2,
-    "name": "WioCanliTV",
-    "internalName": "WioCanliTV",
-    "pluginClassName": "dev.wiojelt.wiocanlitv.WioCanliTVPlugin",
-    "authors": [
-      "Wiojelt"
-    ],
-    "description": "WioCanliTV · DoH destekli, çoklu ayna ve ayarlanabilir ülke kategorileriyle canlı TV ve spor kanalları.",
-    "fileSize": 173039,
-    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/WioCanliTV.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-eaf1c28c227a8d5f620172c75553d44bd08491660aa1b4ebc838d94f2e047344",
-    "hash": "eaf1c28c227a8d5f620172c75553d44bd08491660aa1b4ebc838d94f2e047344"
   }
 ]
